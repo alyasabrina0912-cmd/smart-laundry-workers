@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dobi Bersih Laundry</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+header{
+    background:#0077cc;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    background:#005fa3;
+    padding:15px;
+    text-align:center;
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 20px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#ffeb3b;
+    text-decoration:underline;
+}
+
+.hero{
+    background:#e6f3ff;
+    text-align:center;
+    padding:100px 20px;
+}
+
+.hero h1{
+    color:#0077cc;
+    font-size:55px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:22px;
+    margin-bottom:25px;
+}
+
+.btn{
+    display:inline-block;
+    background:#0077cc;
+    color:white;
+    padding:15px 30px;
+    text-decoration:none;
+    border-radius:8px;
+    transition:0.3s;
+    border:none;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.btn:hover{
+    background:#005fa3;
+    transform:scale(1.05);
+}
+
+.services{
+    text-align:center;
+    padding:60px 20px;
+    background:white;
+}
+
+.services h2{
+    margin-bottom:30px;
+    color:#0077cc;
+    font-size:35px;
+}
+
+.service-box{
+    display:inline-block;
+    width:250px;
+    background:#f9f9f9;
+    padding:20px;
+    margin:10px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.service-box:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 20px rgba(0,119,204,0.3);
+}
+
+.booking{
+    background:white;
+    padding:60px 20px;
+}
+
+.booking h2{
+    text-align:center;
+    margin-bottom:30px;
+    color:#0077cc;
+    font-size:35px;
+}
+
+form{
+    max-width:500px;
+    margin:auto;
+}
+
+label{
+    display:block;
+    margin-top:15px;
+    font-weight:bold;
+    color:#333;
+}
+
+input[type="text"],
+input[type="tel"],
+input[type="number"],
+select{
+    width:100%;
+    padding:10px;
+    margin-top:5px;
+    margin-bottom:15px;
+    border:1px solid #ddd;
+    border-radius:5px;
+    font-size:14px;
+}
+
+input[type="radio"]{
+    margin-right:8px;
+}
+
+.radio-group{
+    margin:15px 0;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    background:#0077cc;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    font-weight:bold;
+    font-size:16px;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#005fa3;
+}
+
+.contact{
+    text-align:center;
+    padding:50px;
+    background:#f9f9f9;
+}
+
+.contact h2{
+    color:#0077cc;
+    font-size:35px;
+    margin-bottom:30px;
+}
+
+.contact p{
+    font-size:18px;
+    margin:10px 0;
+    color:#333;
+}
+
+footer{
+    background:#0077cc;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size:35px;
+    }
+    
+    .hero p {
+        font-size:16px;
+    }
+    
+    nav a {
+        margin:0 10px;
+        font-size:14px;
+    }
+    
+    .service-box {
+        width:100%;
+        max-width:300px;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>🧺 Dobi Bersih Laundry</h1>
+    <p>Perkhidmatan Dobi Cepat & Berkualiti</p>
+</header>
+
+<nav>
+    <a href="#home">🏠 Home</a>
+    <a href="#services">🛠️ Servis</a>
+    <a href="#booking">📋 Tempahan</a>
+    <a href="#contact">📞 Hubungi Kami</a>
+</nav>
+
+<section class="hero" id="home">
+    <h1>Selamat Datang ke Dobi Bersih</h1>
+    <p>Kami menyediakan perkhidmatan mencuci, mengering dan menggosok pakaian.</p>
+    <p><strong>⚡ Siap Dalam Masa 30 Minit</strong></p>
+    <a href="#booking" class="btn">Tempah Sekarang</a>
+</section>
+
+<section class="services" id="services">
+    <h2>Perkhidmatan Kami</h2>
+
+    <div class="service-box">
+        <h3>💧 Cuci Sahaja</h3>
+        <p>Pakaian dicuci dengan bersih dan wangi.</p>
+    </div>
+
+    <div class="service-box">
+        <h3>🌪️ Kering Sahaja</h3>
+        <p>Perkhidmatan pengeringan pakaian yang cepat.</p>
+    </div>
+
+    <div class="service-box">
+        <h3>🔄 Cuci & Kering</h3>
+        <p>Pakej lengkap mencuci dan mengeringkan pakaian.</p>
+    </div>
+
+    <div class="service-box">
+        <h3>👔 Gosok Pakaian</h3>
+        <p>Pakaian digosok kemas dan profesional.</p>
+    </div>
+</section>
+
+<section class="booking" id="booking">
+    <h2>Borang Tempahan</h2>
+
+    <form id="bookingForm">
+        <label>Nama Pelanggan</label>
+        <input type="text" id="name" placeholder="Masukkan nama anda" required>
+
+        <label>No Telefon</label>
+        <input type="tel" id="phone" placeholder="Contoh: 0123456789" required>
+
+        <label>Pilih Perkhidmatan</label>
+        <select id="service" required>
+            <option value="">-- Pilih Servis --</option>
+            <option value="cuci">Cuci Sahaja</option>
+            <option value="kering">Kering Sahaja</option>
+            <option value="cukikering">Cuci & Kering</option>
+            <option value="gosok">Gosok Pakaian</option>
+        </select>
+
+        <label>Berat Pakaian (KG)</label>
+        <input type="number" id="weight" min="1" placeholder="Contoh: 5" required>
+
+        <label>Kaedah Pembayaran</label>
+        <div class="radio-group">
+            <input type="radio" id="payment1" name="payment" value="tunai" required>
+            <label for="payment1" style="display:inline; margin:0;">Tunai</label>
+        </div>
+
+        <div class="radio-group">
+            <input type="radio" id="payment2" name="payment" value="fpx">
+            <label for="payment2" style="display:inline; margin:0;">Online Banking (FPX)</label>
+        </div>
+
+        <div class="radio-group">
+            <input type="radio" id="payment3" name="payment" value="tng">
+            <label for="payment3" style="display:inline; margin:0;">Touch 'n Go eWallet</label>
+        </div>
+
+        <div class="radio-group">
+            <input type="radio" id="payment4" name="payment" value="card">
+            <label for="payment4" style="display:inline; margin:0;">Kad Debit / Kredit</label>
+        </div>
+
+        <button type="submit">Hantar Tempahan</button>
+    </form>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Hubungi Kami</h2>
+    <p>📍 Johor Bahru, Malaysia</p>
+    <p>📞 <a href="tel:0123456789" style="color:#0077cc; text-decoration:none;">012-3456789</a></p>
+    <p>✉️ <a href="mailto:info@dobibersih.com" style="color:#0077cc; text-decoration:none;">info@dobibersih.com</a></p>
+    <p>🕒 Waktu Operasi: 8.00 pagi - 10.00 malam</p>
+</section>
+
+<footer>
+    <p>&copy; 2026 Dobi Bersih Laundry. Hak Cipta Terpelihara.</p>
+</footer>
+
+<script>
+document.getElementById('bookingForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    
+    const name = document.getElementById('name').value;
+    const phone = document.getElementById('phone').value;
+    const service = document.getElementById('service').value;
+    const weight = document.getElementById('weight').value;
+    const payment = document.querySelector('input[name="payment"]:checked').value;
+    
+    const message = `Tempahan Baru dari ${name}:\n\nNo Telefon: ${phone}\nPerkhidmatan: ${service}\nBerat: ${weight} KG\nPembayaran: ${payment}`;
+    
+    alert('Terima kasih! Tempahan anda telah diterima.\n\n' + message);
+    this.reset();
+});
+</script>
+
+</body>
+</html>
